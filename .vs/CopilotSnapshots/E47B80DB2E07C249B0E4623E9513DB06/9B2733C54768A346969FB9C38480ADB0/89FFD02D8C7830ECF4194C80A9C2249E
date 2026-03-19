@@ -1,0 +1,44 @@
+﻿using CommunityToolkit.Maui;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Runtime.CompilerServices;
+using System.Text;
+using System.Windows.Input;
+
+namespace MauiDemos.ViewModels
+{
+    public partial class PopupViewModel : INotifyPropertyChanged
+    {
+        protected IPopupService popupService;
+
+        private string? _name;
+        public string? Name
+        {
+            get => _name;
+            set => SetProperty(ref _name, value);
+  
+        }
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+        public PopupViewModel(IPopupService popupService)
+        {
+            this.popupService = popupService;
+
+        }
+
+        public void SetProperty<T>(ref T field, T value, [CallerMemberName] string? propertyName = null)
+        {
+            if (!EqualityComparer<T>.Default.Equals(field, value))
+            {
+                field = value;
+                OnPropertyChanged(propertyName);
+            }
+        }
+
+        private void OnPropertyChanged([CallerMemberName] string? propertyName = null)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+        }
+    }
+}

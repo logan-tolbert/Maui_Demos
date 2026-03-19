@@ -1,0 +1,22 @@
+﻿using CommunityToolkit.Maui;
+using MauiDemos.Popups;
+using MauiDemos.ViewModels;
+
+namespace MauiDemos
+{
+    public partial class MainPage : ContentPage
+    {
+        readonly IPopupService _popupService;
+        MainPage(IPopupService popupService)
+        {
+            InitializeComponent();
+            _popupService = popupService;
+        }
+
+        private void OnButtonClicked(object sender, EventArgs e)
+        {
+            // Show the registered transient popup (KeypadView / KeypadViewModel)
+            _popupService.ShowPopup<KeypadViewModel>(Shell.Current);
+        }
+    }
+}

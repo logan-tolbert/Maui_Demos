@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="MauiDemos" mvid="99ab877d7597473da9f94fc54cbf0c5e">
+  <java-to-managed>
+    <entry java-name="crc64309cc8930515a21d/MainActivity" managed-name="MauiDemos.MainActivity, MauiDemos" managed-type-token-id="33554451" />
+    <entry java-name="crc64309cc8930515a21d/MainApplication" managed-name="MauiDemos.MainApplication, MauiDemos" managed-type-token-id="33554452" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64309cc8930515a21d/MainActivity" managed-name="MauiDemos.MainActivity, MauiDemos" managed-type-token-id="33554451" />
+    <entry java-name="crc64309cc8930515a21d/MainApplication" managed-name="MauiDemos.MainApplication, MauiDemos" managed-type-token-id="33554452" />
+  </managed-to-java>
+</api>
